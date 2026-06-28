@@ -4384,8 +4384,7 @@ static Qt::HighDpiScaleFactorRoundingPolicy GetHighDpiRoundingPolicy() {
 
 int LaunchQtFrontend(int argc, char* argv[]) {
 #ifdef __APPLE__
-    // Ensure that the linker doesn't optimize qt_swizzle.mm out of existence.
-    QtSwizzle::Dummy();
+    QtSwizzle::Initialize();
 #endif
 
 #if MICROPROFILE_ENABLED
