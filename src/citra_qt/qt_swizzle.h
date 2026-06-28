@@ -4,6 +4,6 @@
 
 namespace QtSwizzle {
 
-void Dummy();
+void Initialize();
 
 } // namespace QtSwizzle

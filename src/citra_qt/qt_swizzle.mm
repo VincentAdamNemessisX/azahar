@@ -7,9 +7,9 @@
 
 namespace QtSwizzle {
 
-void Dummy() {
-    // Call this anywhere to make sure that qt_swizzle.mm is linked.
-    // noop
+void Initialize() {
+    [[NSUserDefaults standardUserDefaults]
+        registerDefaults:@{@"ApplePersistenceIgnoreState" : @YES}];
 }
 
 } // namespace QtSwizzle
