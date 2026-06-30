@@ -1,5 +1,5 @@
 # This Dockerfile assumes that it is being built from the project root directory, e.g.:
-# $ docker build -f docker/azahar-room/Dockerfile -t azahar-room .
+# $ docker build -f docker/nemessix-room/Dockerfile -t nemessix-room .
 
 # --- Builder ----------------
 FROM opensauce04/azahar-build-environment:latest AS builder
@@ -16,7 +16,7 @@ RUN cmake /var/azahar-src -G Ninja \
                           -DENABLE_ROOM=ON \
                           -DENABLE_ROOM_STANDALONE=ON
 RUN ninja
-RUN mv ./bin/Release/azahar-room /usr/local/bin/
+RUN mv ./bin/Release/nemessix-room /usr/local/bin/
 
 # --- Final ------------------
 FROM debian:trixie AS final
@@ -24,4 +24,4 @@ FROM debian:trixie AS final
 RUN apt-get update && apt-get -y full-upgrade
 RUN apt-get install -y iputils-ping net-tools
 
-COPY --from=builder /usr/local/bin/azahar-room /usr/local/bin/azahar-room
+COPY --from=builder /usr/local/bin/nemessix-room /usr/local/bin/nemessix-room

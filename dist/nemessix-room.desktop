@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Nemessix Room
+Comment=Multiplayer room host for Nemessix
+Icon=io.github.vincentadamnemessisx.Nemessix
+TryExec=nemessix-room
+Exec=nemessix-room %f
+Categories=Game;Emulator;
+Keywords=3DS;Nintendo;Azahar;Citra;Wyvern;Hunter;

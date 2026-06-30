@@ -11,11 +11,11 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Azahar</string>
+   <string>Nemessix</string>
   </property>
   <property name="windowIcon">
    <iconset>
-    <normaloff>dist/azahar.png</normaloff>dist/azahar.png</iconset>
+    <normaloff>dist/nemessix.png</normaloff>dist/nemessix.png</iconset>
   </property>
   <property name="tabShape">
    <enum>QTabWidget::Rounded</enum>
@@ -342,7 +342,7 @@
   </action>
   <action name="action_About">
    <property name="text">
-    <string>About Azahar</string>
+    <string>About Nemessix</string>
    </property>
    <property name="menuRole">
     <enum>QAction::AboutRole</enum>
@@ -574,7 +574,7 @@
     <string>Open Log Folder</string>
    </property>
    <property name="toolTip">
-    <string>Opens the Azahar Log folder</string>
+    <string>Opens the Nemessix Log folder</string>
    </property>
   </action>
   <action name="action_Screen_Layout_Default">
@@ -744,7 +744,7 @@
   </action>
   <action name="action_Open_Citra_Folder">
    <property name="text">
-    <string>Open Azahar Folder</string>
+    <string>Open Nemessix Folder</string>
    </property>
   </action>
   <action name="action_Configure_Current_Game">

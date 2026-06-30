@@ -14,7 +14,7 @@ void Initialize() {
 
 } // namespace QtSwizzle
 
-@implementation QMetalLayer (AzaharPatch)
+@implementation QMetalLayer (NemessixPatch)
 
 + (void)load {
     static dispatch_once_t onceToken;

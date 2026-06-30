@@ -1,4 +1,4 @@
-name: citra-build
+name: nemessix-build
 
 on:
   push:
@@ -84,7 +84,7 @@ jobs:
       - name: Rename AppImage
         if: ${{ matrix.target == 'appimage-wayland' && env.SHOULD_RUN == 'true' }}
         run: |
-          mv artifacts/azahar.AppImage artifacts/azahar-wayland.AppImage
+          mv artifacts/nemessix.AppImage artifacts/nemessix-wayland.AppImage
       - name: Generate SBOM
         if: ${{ contains(matrix.target, 'appimage') && github.ref_type == 'tag' && env.SHOULD_RUN == 'true' }}
         uses: anchore/sbom-action@v0
